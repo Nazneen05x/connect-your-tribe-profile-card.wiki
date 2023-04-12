@@ -1,4 +1,4 @@
-# visitekaartje ✨
+# Visitekaartje ✨
 
 <img width="371" alt="Scherm­afbeelding 2023-04-12 om 20 37 27" src="https://user-images.githubusercontent.com/112861261/231553644-cec76ab8-77be-4f6b-b798-3c5efd74b55e.png">
 
