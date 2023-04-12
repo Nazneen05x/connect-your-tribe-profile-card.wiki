@@ -1,3 +1,16 @@
+#  Node code (Visitekaartje) -  Code/Design review.
+
+Vandaag (vrijdag 10-02-2023) heb ik een code design review gedaan binnen mijn squad (squad B). Ik heb samen met Rayan, Youssra en Demi de code design review gedaan. We hebben gereflecteerd op de definition of done en review gedaan op ons gemaakte visitekaartje.
+
+De vragen waarop we (ik) heb gereflecteerd:
+
+1. Is het eindresultaat gedocumenteerd in wiki aan de hand van de DLC?
+2. Is het kaartje gepubliceerd via cyclic.sh?
+3. Gebruik het kaartje gegevens uit de rest api op whois.fdnd.nl
+4. Is het visitekaartje gemaakt met node?
+
+> Bekijk hier mijn visitekaartje: https://bright-trench-coat-ray.cyclic.app/
+
 
 # Issues 🗣️
 
